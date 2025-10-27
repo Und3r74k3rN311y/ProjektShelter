@@ -1,0 +1,429 @@
+{
+  "format": 1,
+  "restore": {
+    "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Console\\ProjectApp.Console.csproj": {}
+  },
+  "projects": {
+    "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Abstractions\\ProjectApp.Abstractions.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Abstractions\\ProjectApp.Abstractions.csproj",
+        "projectName": "ProjectApp.Abstractions",
+        "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Abstractions\\ProjectApp.Abstractions.csproj",
+        "packagesPath": "C:\\Users\\Student\\.nuget\\packages\\",
+        "outputPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Abstractions\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Student\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataModel\\ProjectApp.DataModel.csproj": {
+                "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataModel\\ProjectApp.DataModel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Console\\ProjectApp.Console.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Console\\ProjectApp.Console.csproj",
+        "projectName": "ProjectApp.Console",
+        "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Console\\ProjectApp.Console.csproj",
+        "packagesPath": "C:\\Users\\Student\\.nuget\\packages\\",
+        "outputPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Console\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Student\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataAccess.Memory\\ProjectApp.DataAccess.Memory.csproj": {
+                "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataAccess.Memory\\ProjectApp.DataAccess.Memory.csproj"
+              },
+              "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataModel\\ProjectApp.DataModel.csproj": {
+                "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataModel\\ProjectApp.DataModel.csproj"
+              },
+              "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.ServiceAbstractions\\ProjectApp.Service.Abstractions.csproj": {
+                "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.ServiceAbstractions\\ProjectApp.Service.Abstractions.csproj"
+              },
+              "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Services.Memory\\ProjectApp.Services.csproj": {
+                "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Services.Memory\\ProjectApp.Services.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataAccess.Memory\\ProjectApp.DataAccess.Memory.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataAccess.Memory\\ProjectApp.DataAccess.Memory.csproj",
+        "projectName": "ProjectApp.DataAccess.Memory",
+        "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataAccess.Memory\\ProjectApp.DataAccess.Memory.csproj",
+        "packagesPath": "C:\\Users\\Student\\.nuget\\packages\\",
+        "outputPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataAccess.Memory\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Student\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Abstractions\\ProjectApp.Abstractions.csproj": {
+                "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Abstractions\\ProjectApp.Abstractions.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataModel\\ProjectApp.DataModel.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataModel\\ProjectApp.DataModel.csproj",
+        "projectName": "ProjectApp.DataModel",
+        "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataModel\\ProjectApp.DataModel.csproj",
+        "packagesPath": "C:\\Users\\Student\\.nuget\\packages\\",
+        "outputPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.DataModel\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Student\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.ServiceAbstractions\\ProjectApp.Service.Abstractions.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.ServiceAbstractions\\ProjectApp.Service.Abstractions.csproj",
+        "projectName": "ProjectApp.Service.Abstractions",
+        "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.ServiceAbstractions\\ProjectApp.Service.Abstractions.csproj",
+        "packagesPath": "C:\\Users\\Student\\.nuget\\packages\\",
+        "outputPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.ServiceAbstractions\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Student\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Services.Memory\\ProjectApp.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Services.Memory\\ProjectApp.Services.csproj",
+        "projectName": "ProjectApp.Services",
+        "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Services.Memory\\ProjectApp.Services.csproj",
+        "packagesPath": "C:\\Users\\Student\\.nuget\\packages\\",
+        "outputPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Services.Memory\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Student\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Abstractions\\ProjectApp.Abstractions.csproj": {
+                "projectPath": "d:\\Users\\Student\\Documents\\Franiak\\ProjectApp\\ProjectApp\\ProjectApp.Abstractions\\ProjectApp.Abstractions.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
